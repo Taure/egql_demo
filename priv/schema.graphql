@@ -1,0 +1,29 @@
+type Query {
+  "Greet someone by name"
+  hello(name: String = "World"): String!
+
+  "List all books"
+  books: [Book]
+
+  "Find a book by ID"
+  book(id: ID!): Book
+
+  "List all authors"
+  authors: [Author]
+}
+
+type Mutation {
+  "Add a new book"
+  addBook(title: String!, authorId: ID!): Book
+}
+
+type Book {
+  id: ID!
+  title: String!
+  author: Author
+}
+
+type Author {
+  id: ID!
+  name: String!
+}

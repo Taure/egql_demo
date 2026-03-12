@@ -1,0 +1,20 @@
+%% -*- mode: erlang;erlang-indent-level: 4;indent-tabs-mode: nil -*-
+{application, egql_demo, [
+    {description, "egql_demo managed by Nova"},
+    {vsn, git},
+    {registered, []},
+    {mod, {egql_demo_app, []}},
+    {included_applications, []},
+    {applications, [
+        kernel,
+        stdlib,
+        nova,
+        graphql,
+        egql_nova
+    ]},
+    {env, []},
+    {modules, []},
+    {maintainers, []},
+    {licenses, ["Apache 2.0"]},
+    {links, []}
+]}.
