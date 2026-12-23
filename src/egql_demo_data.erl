@@ -4,9 +4,17 @@
 
 books() ->
     [
-        #{<<"id">> => <<"1">>, <<"title">> => <<"The Erlang Runtime System">>, <<"author_id">> => <<"1">>},
+        #{
+            <<"id">> => <<"1">>,
+            <<"title">> => <<"The Erlang Runtime System">>,
+            <<"author_id">> => <<"1">>
+        },
         #{<<"id">> => <<"2">>, <<"title">> => <<"Programming Erlang">>, <<"author_id">> => <<"2">>},
-        #{<<"id">> => <<"3">>, <<"title">> => <<"Designing for Scalability with Erlang/OTP">>, <<"author_id">> => <<"3">>}
+        #{
+            <<"id">> => <<"3">>,
+            <<"title">> => <<"Designing for Scalability with Erlang/OTP">>,
+            <<"author_id">> => <<"3">>
+        }
     ].
 
 authors() ->
